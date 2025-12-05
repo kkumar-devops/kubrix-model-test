@@ -1,0 +1,8 @@
+site_name: "model-test"
+site_description: "Documentation for model-test"
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core
